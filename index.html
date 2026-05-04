@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody Hub - Музыкальный Портал</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>Melody Hub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Главная</a></li>
+                <li><a href="#artists" class="nav-link" data-section="artists">Исполнители</a></li>
+                <li><a href="#albums" class="nav-link" data-section="albums">Альбомы</a></li>
+                <li><a href="#player" class="nav-link" data-section="player">Плеер</a></li>
+                <li><a href="#playlist" class="nav-link" data-section="playlist">Плейлисты</a></li>
+            </ul>
+            <input type="text" class="search-input" id="searchInput" placeholder="Поиск песен...">
+        </div>
+    </nav>
+
+    
+    <section id="home" class="section home-section">
+        <div class="hero">
+            <h1>Добро пожаловать в Melody Hub</h1>
+            <p>Откройте мир музыки. Слушайте лучшие треки и открывай новых исполнителей</p>
+            <button class="btn btn-primary" onclick="scrollToSection('albums')">Начни слушать</button>
+        </div>
+
+        <div class="featured-section">
+            <h2>Избранное</h2>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://via.placeholder.com/300x300?text=The+Weeknd" alt="The Weeknd">
+                    </div>
+                    <h3>The Weeknd</h3>
+                    <p>Канадский поп-звезда</p>
+                    <button class="btn btn-small">Слушать</button>
+                </div>
+
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://via.placeholder.com/300x300?text=Taylor+Swift" alt="Taylor Swift">
+                    </div>
+                    <h3>Taylor Swift</h3>
+                    <p>Королева поп-музыки</p>
+                    <button class="btn btn-small">Слушать</button>
+                </div>
+
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://via.placeholder.com/300x300?text=Bad+Bunny" alt="Bad Bunny">
+                    </div>
+                    <h3>Bad Bunny</h3>
+                    <p>Латиноамериканский рэпер</p>
+                    <button class="btn btn-small">Слушать</button>
+                </div>
+
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="https://via.placeholder.com/300x300?text=Dua+Lipa" alt="Dua Lipa">
+                    </div>
+                    <h3>Dua Lipa</h3>
+                    <p>Британская певица</p>
+                    <button class="btn btn-small">Слушать</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="trending-section">
+            <h2>Топ треки на этой неделе</h2>
+            <div class="trending-list">
+                <div class="trend-item">
+                    <span class="trend-number">1</span>
+                    <div class="trend-info">
+                        <p class="trend-title">Blinding Lights</p>
+                        <p class="trend-artist">The Weeknd</p>
+                    </div>
+                    <div class="trend-stats">
+                        <span>⭐ 4.8 M прослушиваний</span>
+                    </div>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-number">2</span>
+                    <div class="trend-info">
+                        <p class="trend-title">Anti-Hero</p>
+                        <p class="trend-artist">Taylor Swift</p>
+                    </div>
+                    <div class="trend-stats">
+                        <span>⭐ 4.7 M прослушиваний</span>
+                    </div>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-number">3</span>
+                    <div class="trend-info">
+                        <p class="trend-title">Ella Baila Sola</p>
+                        <p class="trend-artist">Bad Bunny, Eslabon Armado</p>
+                    </div>
+                    <div class="trend-stats">
+                        <span>⭐ 4.5 M прослушиваний</span>
+                    </div>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-number">4</span>
+                    <div class="trend-info">
+                        <p class="trend-title">As It Was</p>
+                        <p class="trend-artist">Harry Styles</p>
+                    </div>
+                    <div class="trend-stats">
+                        <span>⭐ 4.9 M прослушиваний</span>
+                    </div>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-number">5</span>
+                    <div class="trend-info">
+                        <p class="trend-title">Dance The Night</p>
+                        <p class="trend-artist">Dua Lipa</p>
+                    </div>
+                    <div class="trend-stats">
+                        <span>⭐ 4.6 M прослушиваний</span>
+                    </div>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="artists" class="section artists-section">
+        <h2>Топ Исполнители</h2>
+        <div class="artists-grid">
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=The+Weeknd" alt="The Weeknd">
+                <h3>The Weeknd</h3>
+                <p>Pop, R&B</p>
+                <p class="followers">👥 78.2M подписчиков</p>
+                <button class="btn btn-small">Проф</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Taylor+Swift" alt="Taylor Swift">
+                <h3>Taylor Swift</h3>
+                <p>Pop, Country</p>
+                <p class="followers">👥 82.5M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Bad+Bunny" alt="Bad Bunny">
+                <h3>Bad Bunny</h3>
+                <p>Latin Trap, Reggaeton</p>
+                <p class="followers">👥 95.3M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Dua+Lipa" alt="Dua Lipa">
+                <h3>Dua Lipa</h3>
+                <p>Pop, Dance</p>
+                <p class="followers">👥 71.8M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Harry+Styles" alt="Harry Styles">
+                <h3>Harry Styles</h3>
+                <p>Pop, Rock</p>
+                <p class="followers">👥 68.4M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Ariana+Grande" alt="Ariana Grande">
+                <h3>Ariana Grande</h3>
+                <p>Pop, R&B</p>
+                <p class="followers">👥 85.1M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Drake" alt="Drake">
+                <h3>Drake</h3>
+                <p>Hip-Hop, Rap</p>
+                <p class="followers">👥 71.2M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+
+            <div class="artist-card">
+                <img src="https://via.placeholder.com/250x250?text=Billie+Eilish" alt="Billie Eilish">
+                <h3>Billie Eilish</h3>
+                <p>Alternative, Pop</p>
+                <p class="followers">👥 72.6M подписчиков</p>
+                <button class="btn btn-small">Профиль</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="albums" class="section albums-section">
+        <h2>Популярные Альбомы</h2>
+        <div class="albums-grid">
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Starboy" alt="Starboy">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Starboy</h3>
+                <p>The Weeknd</p>
+                <p class="year">2016 • 13 трeков</p>
+                <p class="rating">⭐ 4.8/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Midnights" alt="Midnights">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Midnights</h3>
+                <p>Taylor Swift</p>
+                <p class="year">2022 • 13 трeков</p>
+                <p class="rating">⭐ 4.9/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Un+x+100" alt="Un x 100">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Un x 100, Vo</h3>
+                <p>Bad Bunny</p>
+                <p class="year">2023 • 15 трeков</p>
+                <p class="rating">⭐ 4.7/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Future+Nostalgia" alt="Future Nostalgia">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Future Nostalgia</h3>
+                <p>Dua Lipa</p>
+                <p class="year">2020 • 11 трeков</p>
+                <p class="rating">⭐ 4.8/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Fine+Line" alt="Fine Line">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Fine Line</h3>
+                <p>Harry Styles</p>
+                <p class="year">2019 • 13 трeков</p>
+                <p class="rating">⭐ 4.6/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Positions" alt="Positions">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Positions</h3>
+                <p>Ariana Grande</p>
+                <p class="year">2020 • 13 трeков</p>
+                <p class="rating">⭐ 4.7/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Certified+Lover" alt="Certified Lover">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Certified Lover Boy</h3>
+                <p>Drake</p>
+                <p class="year">2021 • 16 трeков</p>
+                <p class="rating">⭐ 4.5/5</p>
+            </div>
+
+            <div class="album-card">
+                <div class="album-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Happier+Than+Ever" alt="Happier Than Ever">
+                    <button class="play-album"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Happier Than Ever</h3>
+                <p>Billie Eilish</p>
+                <p class="year">2021 • 13 трeков</p>
+                <p class="rating">⭐ 4.6/5</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="player" class="section player-section">
+        <h2>Музыкальный Плеер</h2>
+        <div class="player-container">
+            <div class="player-now-playing">
+                <img id="playerAlbumArt" src="https://via.placeholder.com/300x300?text=Album" alt="Album Art">
+                <div class="now-playing-info">
+                    <h3 id="currentTrackTitle">Blinding Lights</h3>
+                    <p id="currentTrackArtist">The Weeknd</p>
+                </div>
+            </div>
+
+            <div class="player-controls">
+                <div class="time-display">
+                    <span id="currentTime">0:00</span>
+                    <div class="progress-bar">
+                        <div id="progress" class="progress-fill"></div>
+                        <input type="range" id="progressInput" min="0" max="100" value="0">
+                    </div>
+                    <span id="duration">3:45</span>
+                </div>
+
+                <div class="control-buttons">
+                    <button id="prevBtn" class="control-btn"><i class="fas fa-step-backward"></i></button>
+                    <button id="playBtn" class="control-btn play-pause"><i class="fas fa-play"></i></button>
+                    <button id="nextBtn" class="control-btn"><i class="fas fa-step-forward"></i></button>
+                    <button id="repeatBtn" class="control-btn"><i class="fas fa-redo"></i></button>
+                    <button id="shuffleBtn" class="control-btn"><i class="fas fa-random"></i></button>
+                </div>
+
+                <div class="volume-control">
+                    <i class="fas fa-volume-down"></i>
+                    <input type="range" id="volumeSlider" min="0" max="100" value="70">
+                    <i class="fas fa-volume-up"></i>
+                </div>
+            </div>
+
+            <div class="queue-section">
+                <h3>Очередь (10 треков)</h3>
+                <div id="queueList" class="queue-list">
+                    <div class="queue-item active">
+                        <span>1. Blinding Lights - The Weeknd</span>
+                        <span class="duration">3:45</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>2. Anti-Hero - Taylor Swift</span>
+                        <span class="duration">3:20</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>3. Ella Baila Sola - Bad Bunny</span>
+                        <span class="duration">3:55</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>4. As It Was - Harry Styles</span>
+                        <span class="duration">3:12</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>5. Dance The Night - Dua Lipa</span>
+                        <span class="duration">3:35</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>6. Levitating - Dua Lipa ft. DaBaby</span>
+                        <span class="duration">3:23</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>7. Good 4 U - Olivia Rodrigo</span>
+                        <span class="duration">2:58</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>8. Heat Waves - Glass Animals</span>
+                        <span class="duration">3:59</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>9. Uptown Funk - Mark Ronson ft. Bruno Mars</span>
+                        <span class="duration">4:30</span>
+                    </div>
+                    <div class="queue-item">
+                        <span>10. Don't Start Now - Dua Lipa</span>
+                        <span class="duration">3:32</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="playlist" class="section playlist-section">
+        <h2>Мои Плейлисты</h2>
+        <div class="playlist-controls">
+            <button class="btn btn-primary" onclick="createPlaylist()"><i class="fas fa-plus"></i> Создать плейлист</button>
+        </div>
+
+        <div class="playlists-grid">
+            <div class="playlist-card">
+                <div class="playlist-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Favorites" alt="Favorites">
+                    <button class="play-playlist"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Избранные</h3>
+                <p>45 песен • Создан 3 месяца назад</p>
+                <div class="playlist-actions">
+                    <button class="btn btn-small">Открыть</button>
+                    <button class="btn btn-small">Удалить</button>
+                </div>
+            </div>
+
+            <div class="playlist-card">
+                <div class="playlist-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Workout" alt="Workout">
+                    <button class="play-playlist"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Тренировка</h3>
+                <p>32 песни • Создан 1 месяц назад</p>
+                <div class="playlist-actions">
+                    <button class="btn btn-small">Открыть</button>
+                    <button class="btn btn-small">Удалить</button>
+                </div>
+            </div>
+
+            <div class="playlist-card">
+                <div class="playlist-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Chill+Vibes" alt="Chill Vibes">
+                    <button class="play-playlist"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Расслабляющие треки</h3>
+                <p>28 песен • Создан 2 месяца назад</p>
+                <div class="playlist-actions">
+                    <button class="btn btn-small">Открыть</button>
+                    <button class="btn btn-small">Удалить</button>
+                </div>
+            </div>
+
+            <div class="playlist-card">
+                <div class="playlist-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Party" alt="Party">
+                    <button class="play-playlist"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Вечеринка</h3>
+                <p>56 песен • Создан неделю назад</p>
+                <div class="playlist-actions">
+                    <button class="btn btn-small">Открыть</button>
+                    <button class="btn btn-small">Удалить</button>
+                </div>
+            </div>
+
+            <div class="playlist-card">
+                <div class="playlist-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Study" alt="Study">
+                    <button class="play-playlist"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Учеба</h3>
+                <p>38 песен • Создан 5 дней назад</p>
+                <div class="playlist-actions">
+                    <button class="btn btn-small">Открыть</button>
+                    <button class="btn btn-small">Удалить</button>
+                </div>
+            </div>
+
+            <div class="playlist-card">
+                <div class="playlist-cover">
+                    <img src="https://via.placeholder.com/200x200?text=Sleep" alt="Sleep">
+                    <button class="play-playlist"><i class="fas fa-play"></i></button>
+                </div>
+                <h3>Для сна</h3>
+                <p>22 песни • Создан 2 недели назад</p>
+                <div class="playlist-actions">
+                    <button class="btn btn-small">Открыть</button>
+                    <button class="btn btn-small">Удалить</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-playlists">
+            <h2 style="margin-top: 3rem; margin-bottom: 2rem;">Популярные плейлисты</h2>
+            <div class="playlists-grid">
+                <div class="playlist-card">
+                    <div class="playlist-cover">
+                        <img src="https://via.placeholder.com/200x200?text=Top50" alt="Top 50">
+                        <button class="play-playlist"><i class="fas fa-play"></i></button>
+                    </div>
+                    <h3>Топ 50 этой недели</h3>
+                    <p>✓ Официальный плейлист • 50 песен</p>
+                </div>
+
+                <div class="playlist-card">
+                    <div class="playlist-cover">
+                        <img src="https://via.placeholder.com/200x200?text=New+Releases" alt="New Releases">
+                        <button class="play-playlist"><i class="fas fa-play"></i></button>
+                    </div>
+                    <h3>Новинки этой недели</h3>
+                    <p>✓ Официальный плейлист • 43 песни</p>
+                </div>
+
+                <div class="playlist-card">
+                    <div class="playlist-cover">
+                        <img src="https://via.placeholder.com/200x200?text=Viral" alt="Viral">
+                        <button class="play-playlist"><i class="fas fa-play"></i></button>
+                    </div>
+                    <h3>Вирусные треки</h3>
+                    <p>✓ Официальный плейлист • 67 песен</p>
+                </div>
+
+                <div class="playlist-card">
+                    <div class="playlist-cover">
+                        <img src="https://via.placeholder.com/200x200?text=Classics" alt="Classics">
+                        <button class="play-playlist"><i class="fas fa-play"></i></button>
+                    </div>
+                    <h3>Музыка 80s и 90s</h3>
+                    <p>✓ Официальный плейлист • 89 песен</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>О нас</h4>
+                <p>Melody Hub - это ваш попутчик в мире музыки. Слушайте любимые трeки и открывайте новых исполнителей каждый день.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Ссылки</h4>
+                <ul>
+                    <li><a href="#about">О сайте</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                    <li><a href="#privacy">Конфиденциальность</a></li>
+                    <li><a href="#terms">Условия использования</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Следите за нами</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Melody Hub. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
